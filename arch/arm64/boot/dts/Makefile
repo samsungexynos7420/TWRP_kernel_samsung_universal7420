@@ -27,6 +27,14 @@ dtb-$(CONFIG_BOARD_ZEROLTECAN) += exynos7420-zerolte_usa_01.dtb \
  exynos7420-zerolte_usa_05.dtb \
  exynos7420-zerolte_usa_06.dtb \
  exynos7420-zerolte_usa_07.dtb
+dtb-$(CONFIG_BOARD_ZEROFLTECHN) += exynos7420-zeroflte_chn_00.dtb \
+ exynos7420-zeroflte_chn_01.dtb \
+ exynos7420-zeroflte_chn_02.dtb \
+ exynos7420-zeroflte_chn_03.dtb \
+ exynos7420-zeroflte_chn_04.dtb
+dtb-$(CONFIG_BOARD_ZEROLTECHN) += exynos7420-zerolte_chn_tw_00.dtb \
+ exynos7420-zerolte_chn_tw_01.dtb \
+ exynos7420-zerolte_chn_tw_02.dtb
 dtb-$(CONFIG_BOARD_ZENLTE) += exynos7420-zenlte_eur_open_00.dtb  \
  exynos7420-zenlte_eur_open_01.dtb \
  exynos7420-zenlte_eur_open_02.dtb \

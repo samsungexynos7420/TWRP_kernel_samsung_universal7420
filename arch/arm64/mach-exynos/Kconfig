@@ -422,6 +422,16 @@ config BOARD_ZEROLTECAN
 	depends on SOC_EXYNOS7420 && !BOARD_7420_UNIFY
 	default n
 
+config BOARD_ZEROFLTECHN
+	bool "Samsung Galaxy S6 (China)"
+	depends on SOC_EXYNOS7420 && !BOARD_7420_UNIFY
+	default n
+
+config BOARD_ZEROLTECHN
+	bool "Samsung Galaxy S6 Edge (China)"
+	depends on SOC_EXYNOS7420 && !BOARD_7420_UNIFY
+	default n
+
 config BOARD_ZENLTE
 	bool "Samsung Galaxy S6 Edge+"
 	depends on SOC_EXYNOS7420 && !BOARD_7420_UNIFY
